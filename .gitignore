@@ -21,3 +21,8 @@ env/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Microsoft Office temporary files
+~$*
+~WRL*.tmp
+*.tmp
